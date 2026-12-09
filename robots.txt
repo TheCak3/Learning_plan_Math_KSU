@@ -1,0 +1,28 @@
+# ขอให้บอทที่เก็บข้อมูลไปฝึกโมเดล AI ไม่เข้ามาเก็บข้อมูลจากเว็บไซต์นี้
+# เครื่องมือค้นหาทั่วไป (เช่น Googlebot) และการเปิดอ่านตามคำขอของผู้ใช้ยังเข้าได้ตามปกติ
+# ไฟล์นี้มีผลเฉพาะเมื่ออยู่ระดับบนสุดของโดเมน: https://thecak3.github.io/robots.txt
+# เป็นการขอความร่วมมือ บอทที่ไม่ปฏิบัติตามมาตรฐานจะไม่สนใจไฟล์นี้
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: *
+Allow: /
